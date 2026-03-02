@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programming Pathshala</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="stripe"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="logo">
+      <div class="logo-icon">P</div>
+      <span class="logo-text">Programming Pathshala</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#">Fellowship Program <span class="nav-sub">Launch Tech Career</span></a></li>
+      <li><a href="#">Renaissance <span class="nav-sub">Interview Prepration</span></a></li>
+      <li><a href="#">Certification Courses ▾ <span class="nav-sub">In-Demand Skills</span></a></li>
+      <li><a href="#">Resources ▾ <span class="nav-sub">Free Learning</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="badge">✦ Build Skills For Free</div>
+      <h1 class="hero-title">&lt;Code<br/>Everyday&gt;</h1>
+      <p class="hero-desc">
+        Get job-ready in just 15 minutes a day! Watch quick videos, solve one problem daily, and build your skills—completely free for 100 Days. Refer friends &amp; win rewards
+      </p>
+      <div class="tags">
+        <span class="tag">Exclusive Rewards</span>
+        <span class="tag">Referral Bonuses</span>
+        <span class="tag">Earn Cash Prizes</span>
+        <span class="tag">Daily Problem Solving</span>
+        <span class="tag">Peer Learning</span>
+        <span class="tag">Weekly Live</span>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="card">
+        <div class="tab-row">
+          <button class="tab active" onclick="setTab(this, 'signup')">Sign Up</button>
+          <button class="tab" onclick="setTab(this, 'login')">Log In</button>
+        </div>
+
+        <div id="signup-form">
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter full name" />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email address" />
+          </div>
+          <div class="form-group">
+            <label>WhatsApp Number</label>
+            <div class="phone-row">
+              <div class="country-select">🇮🇳 ▾</div>
+              <input type="tel" placeholder="Enter 10-digit number" style="flex:1;" />
+            </div>
+            <p class="no-spam">We have a strict no-spam policy</p>
+          </div>
+          <div class="form-group">
+            <label>Create Password</label>
+            <input type="password" placeholder="Enter your 6-character password" />
+          </div>
+          <button class="btn-primary">Join the Challenge 🚀</button>
+        </div>
+
+        <div id="login-form" style="display:none;">
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter email address" />
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password" />
+          </div>
+          <button class="btn-primary">Log In →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW DOES IT WORK -->
+  <section class="how-section">
+    <h2 class="how-title">How does it work?</h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-badge">Step 1</span>
+        <div class="step-img">
+          <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f4f1.svg" alt="Watch videos" />
+        </div>
+        <p class="step-text">Watch daily videos to earn points!</p>
+      </div>
+      <div class="step-card">
+        <span class="step-badge">Step 2</span>
+        <div class="step-img">
+          <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f91d.svg" alt="Refer friends" />
+        </div>
+        <p class="step-text">Refer friends for bonus points!</p>
+      </div>
+      <div class="step-card">
+        <span class="step-badge">Step 3</span>
+        <div class="step-img">
+          <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f381.svg" alt="Redeem rewards" />
+        </div>
+        <p class="step-text"><strong>Redeem points for exclusive rewards!</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVITY & POINTS EARNED -->
+  <section class="activity-section">
+    <h2 class="activity-title">Activity &amp; Points Earned</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="tl-box">Sign-up/Login Bonus</div>
+        <div class="tl-arrow">
+          <span class="tl-coin">🪙 +50</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-box">Watch a Video (Daily)</div>
+        <div class="tl-arrow">
+          <span class="tl-coin">🪙 +10/Video</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-box">7-Days Streak</div>
+        <div class="tl-arrow">
+          <span class="tl-coin">🪙 +50/Video</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="tl-box">30-Days Streak</div>
+        <div class="tl-arrow">
+          <span class="tl-coin">🪙 +100</span>
+          <span class="arrow">→</span>
+        </div>
+      </div>
+      <div class="timeline-item last">
+        <div class="tl-box highlight">
+          Hit 100 Days of Code Completion
+          <div class="tl-coin-big">🪙 +500</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="referral-grid">
+      <div class="referral-card">
+        <p class="ref-title">Refer <strong>1</strong> Friend</p>
+        <p class="ref-sub">(Only for successful Signup)</p>
+        <div class="coin-btn">🪙 +50</div>
+      </div>
+      <div class="referral-card">
+        <p class="ref-title">Refer <strong>5</strong> Friends</p>
+        <p class="ref-sub">(Same day to earn <strong>2x</strong> points)</p>
+        <div class="coin-btn">🪙 +500</div>
+      </div>
+      <div class="referral-card">
+        <p class="ref-title">Refer <strong>10</strong> Friend</p>
+        <p class="ref-sub">(Same day to earn <strong>3x</strong> points)</p>
+        <div class="coin-btn">🪙 +1500</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REFERRAL LINK -->
+  <section class="referral-link-section">
+    <h3 class="ref-link-title">Your Referral Link</h3>
+    <div class="ref-link-box">
+      <input type="text" class="ref-link-input" value="http://www.sample.edu/referral" readonly />
+      <button class="ref-link-btn" onclick="copyLink()">Copy Referral link</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+
+      <!-- ABOUT US -->
+      <div class="footer-col">
+        <h4 class="footer-heading">ABOUT US</h4>
+        <ul class="footer-links">
+          <li><a href="#">Join our Community</a></li>
+          <li><a href="#">Success Stories</a></li>
+          <li><a href="#">Blogs</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Refund Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- POPULAR PROGRAMS -->
+      <div class="footer-col">
+        <h4 class="footer-heading">POPULAR PROGRAMS</h4>
+        <ul class="footer-programs">
+          <li class="program-item">
+            <div class="program-thumb">
+              <div class="thumb-placeholder">
+                <span>Tech<br/>Fellowship<br/>Program</span>
+              </div>
+            </div>
+            <span class="program-name">Tech Fellowship Program</span>
+          </li>
+          <li class="program-item">
+            <div class="program-thumb">
+              <div class="thumb-placeholder">
+                <span>Renaissance<br/>for Top Tech<br/>Companies</span>
+              </div>
+            </div>
+            <span class="program-name">Renaissance for Top Tech Companies</span>
+          </li>
+          <li class="program-item">
+            <div class="program-thumb">
+              <div class="thumb-placeholder">
+                <span>Low Level<br/>Design &amp;<br/>Concurrency</span>
+              </div>
+            </div>
+            <span class="program-name">Low Level Design &amp; Concurrency</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- MORE COURSES -->
+      <div class="footer-col">
+        <h4 class="footer-heading">MORE COURSES</h4>
+        <ul class="footer-links">
+          <li><a href="#">Backend Development with Java Spring Boot</a></li>
+          <li><a href="#">Data Structures &amp; Algorithms Essential</a></li>
+          <li><a href="#">Become a Python Expert</a></li>
+          <li><a href="#">Begin with Programming in C++</a></li>
+          <li><a href="#">Frontend Engineering Pro</a></li>
+        </ul>
+      </div>
+
+      <!-- CONTACT US -->
+      <div class="footer-col">
+        <h4 class="footer-heading">CONTACT US</h4>
+        <ul class="footer-contact">
+          <li>📞 +91 9871723495</li>
+          <li>📍 514, Iconic Corenthum Tower, Noida Sector 62, Noida.</li>
+          <li>✉️ help@programmingpathshala.com</li>
+        </ul>
+
+        <h4 class="footer-heading" style="margin-top: 28px;">SOCIAL LINKS</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon">▶</a>
+          <a href="#" class="social-icon">◉</a>
+          <a href="#" class="social-icon">in</a>
+          <a href="#" class="social-icon">f</a>
+        </div>
+
+        <p class="footer-copy">All Right Reserved with @Programming Pathshala</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    function setTab(el, form) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('signup-form').style.display = form === 'signup' ? 'block' : 'none';
+      document.getElementById('login-form').style.display = form === 'login' ? 'block' : 'none';
+    }
+
+    function copyLink() {
+      const input = document.querySelector('.ref-link-input');
+      navigator.clipboard.writeText(input.value);
+      const btn = document.querySelector('.ref-link-btn');
+      btn.textContent = 'Copied!';
+      setTimeout(() => btn.textContent = 'Copy Referral link', 2000);
+    }
+  </script>
+
+</body>
+</html>
